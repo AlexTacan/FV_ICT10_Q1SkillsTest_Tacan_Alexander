@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT10_Q1SkillsTest</title>
+</head>
+
+<body class="container-mt-4" style="text-align: center;">
+        <h1 id="orderplace"></h1>
+
+        <h2 id="menuh2"></h2>
+
+        <form>
+<form>
+    <label>
+        <input type="checkbox" class="menuitem" value="100.00" data-label="Chicken Hamonado">
+        Chicken Hamonado
+    </label><br>
+    <label>
+        <input type="checkbox" class="menuitem" value="90.00" data-label="Tortang Talong">
+        Tortang Talong
+    </label><br>
+    <label>
+        <input type="checkbox" class="menuitem" value="85.00" data-label="Pancit Malabon">
+        Pancit Malabon
+    </label><br>
+    <label>
+        <input type="checkbox" class="menuitem" value="75.00" data-label="Halo-Halo">
+        Halo-Halo
+    </label><br>
+    <label>
+        <input type="checkbox" class="menuitem" value="70.00" data-label="Mais-Con Yelo">
+        Mais-Con Yelo
+    </label><br>
+</form>
+
+        </form>
+        <br>
+
+        <h2 id="customerform"></h2>
+    <div class="form-container">
+        <input id="name" type="text" placeholder="Name">
+        <input id="address" type="text" placeholder="Address">
+        <input id="contactnumber" type="text" placeholder="Contact Number">
+        <button py-click="on_click">Place Order</button>
+        <pre id="string"></pre>
+    </div>
+    <script type="py" src="main.py"></script>
+
+</body>
+</html>
